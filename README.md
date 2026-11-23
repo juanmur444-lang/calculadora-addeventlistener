@@ -2,6 +2,8 @@
 
 Calculadora web hecha con HTML, CSS y JavaScript. Es una práctica para manejar eventos con `addEventListener` en lugar de usar `onclick` en el HTML.
 
+**Demo:** https://juanmur444-lang.github.io/calculadora-addeventlistener/
+
 Práctica académica del Tecnólogo en Análisis y Desarrollo de Software (ADSO), SENA.
 
 ## Funcionalidades
